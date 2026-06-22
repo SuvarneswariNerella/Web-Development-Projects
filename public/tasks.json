@@ -1,0 +1,32 @@
+[
+  {
+    "userId": 1,
+    "id": 1,
+    "title": "Buy groceries",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 2,
+    "title": "Learn Angular",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 3,
+    "title": "Attend Interview",
+    "completed": false
+  },
+  {
+    "userId": 1,
+    "id": 4,
+    "title": "Go for a morning walk",
+    "completed": true
+  },
+  {
+    "userId": 1,
+    "id": 5,
+    "title": "Read React documentation",
+    "completed": false
+  }
+]
